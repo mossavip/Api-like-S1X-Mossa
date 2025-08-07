@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "functions": {
+    "api/add_likes.js": {
+      "runtime": "@vercel/node@3"
+    }
+  },
+  "routes": [
+    {
+      "src": "/add_likes",
+      "dest": "/api/add_likes.js"
+    },
+    {
+      "src": "/api/add_likes",
+      "dest": "/api/add_likes.js"
+    }
+  ]
+}

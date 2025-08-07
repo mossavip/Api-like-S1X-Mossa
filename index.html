@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOSSA S1X Likes API</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+            direction: rtl;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .api-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 30px 0;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+        
+        .endpoint {
+            background: rgba(0,0,0,0.3);
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 1.1rem;
+            margin: 20px 0;
+            word-break: break-all;
+            border-left: 4px solid #4CAF50;
+        }
+        
+        .method {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        
+        .param {
+            color: #FFD700;
+        }
+        
+        .example {
+            background: rgba(0,0,0,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .feature {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            backdrop-filter: blur(5px);
+        }
+        
+        .feature h3 {
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .response-example {
+            background: rgba(0,0,0,0.4);
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            overflow-x: auto;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 { font-size: 2rem; }
+            .container { padding: 20px 10px; }
+            .api-card { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 MOSSA S1X API</h1>
+            <p class="subtitle">واجهة برمجة التطبيقات لزيادة اللايكات</p>
+            <div class="badge">by: MOSSA S1X</div>
+        </div>
+
+        <div class="api-card">
+            <h2>📡 معلومات API</h2>
+            
+            <h3>🔗 رابط API:</h3>
+            <div class="endpoint">
+                <span class="method">GET</span> /add_likes?<span class="param">uid={uid}</span>&<span class="param">key=MOSSA_S1X</span>
+            </div>
+            
+            <h3>📝 المعاملات المطلوبة:</h3>
+            <div class="example">
+                <strong>uid:</strong> معرف الحساب (مطلوب)<br>
+                <strong>key:</strong> مفتاح الوصول = MOSSA_S1X (مطلوب)
+            </div>
+            
+            <h3>💡 مثال على الاستخدام:</h3>
+            <div class="endpoint">
+                https://your-domain.vercel.app/add_likes?uid=123456789&key=MOSSA_S1X
+            </div>
+        </div>
+
+        <div class="api-card">
+            <h3>📤 مثال على الاستجابة:</h3>
+            <div class="response-example">{
+  "success": true,
+  "message": "تم إضافة 100 لايك بنجاح!",
+  "data": {
+    "uid": "123456789",
+    "player_name": "اسم اللاعب",
+    "likes_before": 50,
+    "likes_added": 100,
+    "likes_after": 150,
+    "timestamp": "2025-08-07T20:30:00.000Z",
+    "api_version": "MOSSA S1X v1.0",
+    "developer": "MOSSA S1X"
+  }
+}</div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>⚡ سريع وفعال</h3>
+                <p>استجابة فورية في ثوانٍ معدودة</p>
+            </div>
+            
+            <div class="feature">
+                <h3>🔒 آمن ومحمي</h3>
+                <p>مفتاح وصول آمن لحماية API</p>
+            </div>
+            
+            <div class="feature">
+                <h3>🌐 متوافق عالمياً</h3>
+                <p>يعمل مع جميع التطبيقات والمواقع</p>
+            </div>
+        </div>
+
+        <div class="api-card">
+            <h3>⚠️ رموز الأخطاء:</h3>
+            <div class="example">
+                <strong>400:</strong> معاملات مفقودة (uid أو key)<br>
+                <strong>401:</strong> مفتاح وصول غير صحيح<br>
+                <strong>404:</strong> معرف الحساب غير موجود<br>
+                <strong>500:</strong> خطأ في الخادم
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px; opacity: 0.8;">
+            <p>جميع الحقوق محفوظة © 2025 MOSSA S1X</p>
+        </div>
+    </div>
+</body>
+</html>

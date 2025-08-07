@@ -1,0 +1,16 @@
+{
+  "name": "mossa-s1x-likes-api",
+  "version": "1.0.0",
+  "description": "MOSSA S1X Likes API - زيادة اللايكات",
+  "main": "api/add_likes.js",
+  "scripts": {
+    "start": "node api/add_likes.js",
+    "dev": "node api/add_likes.js"
+  },
+  "keywords": ["api", "likes", "mossa", "s1x"],
+  "author": "MOSSA S1X",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0"
+  }
+}
